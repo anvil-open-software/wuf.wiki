@@ -2,7 +2,7 @@
 
 WUF is a repository on the Anvil Open Software project, established in late '18 as the SVIC team migrated from KION to Weichai America. WUF was initially developed internally by Dematic, Inc. for use in its own applications, but it has since been released to the open source community under the MIT license.
 
-This document describes the implementation of a [CircleCI](https://circleci.com) CI/CD pipeline to deploy WUF in Github Pages.
+This document describes the implementation of a [CircleCI](https://circleci.com) CI/CD pipeline to deploy WUF in [Github Pages](https://wasvic.atlassian.net/wiki/spaces/FLEET/pages/edit-v2/19628455).
 
 # Technologies
 
