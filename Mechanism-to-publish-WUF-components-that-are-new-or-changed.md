@@ -15,7 +15,7 @@ This is a package management enhancement. Our challenge is to automate the publi
 * We will use [lerna](https://github.com/lerna/lerna) to publish the packages with versions not yet present in the registry; the `lerna changed` command will let us know the list of packages that might be published; the `lerna diff` command will let us know all the packages that changed and show us the diffs; interestingly, `lerna changed` provides a superset of the changed packages, also including packages that depend of the changed packages:
 
 Workflow
-* The basic workflow is, o = optional step:
+The basic workflow is, o = optional step:
 * Work on your packages;
 * `o` Find out the repo packages that `lerna` knows about;
 * `o` Find out the dependencies between the `@anviltech` packages;
