@@ -17,10 +17,10 @@ This is a package management enhancement. Our challenge is to automate the publi
 Workflow
 The basic workflow is, o = optional step:
 * Work on your packages;
-* `o` Find out the repo packages that `lerna` knows about;
-* `o` Find out the dependencies between the `@anviltech` packages;
-* Find out the latest version of all `@anviltech` packages in the registry;
-* Find out what packages changed locally;
+* `o` Find out the repo packages that `lerna` knows about: `$ lerna ls -l`;
+* `o` Find out the dependencies between the `@anviltech` packages: `$ yarn list | grep @anviltech`;
+* Find out the latest version of all `@anviltech` packages in the registry: `$ npm search @anviltech --json | json -a name version`;
+* Find out what packages changed locally: `$ lerna changed`;
 * Update the packages' `package.version` using one of the two methods below;
   * Manually;
   * Using lerna version;
